@@ -170,7 +170,7 @@ def footer_html():
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; {date.today().year} DEEP CLEAN. All rights reserved.</p>
+                <p>&copy; {date.today().year} DEEP CLEAN. All rights reserved. Website by <a href="https://gdaimate.com/" style="color:inherit;text-decoration:underline;text-underline-offset:2px">G'dai Mate</a>.</p>
             </div>
         </div>
     </footer>"""
